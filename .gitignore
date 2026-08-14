@@ -6,11 +6,15 @@
 /work/
 /outputs/
 /.git-local/
+/node_modules/
+/dist/
+/release/
 
 # Logs and temporary files
 *.log
 *.tmp
 *.swp
+npm-debug.log*
 
 # Local environment and secrets
 .env

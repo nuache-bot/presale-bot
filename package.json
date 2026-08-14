@@ -1,0 +1,57 @@
+{
+  "name": "signal-av-presale",
+  "version": "0.8.0",
+  "description": "Offline AV presale design and validation application",
+  "author": "nuache-bot",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop-main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist:mac": "electron-builder --mac dmg zip --universal",
+    "dist:win": "electron-builder --win nsis portable --x64"
+  },
+  "devDependencies": {
+    "electron": "43.2.0",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.signalav.presale",
+    "productName": "Signal AV Presale",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "desktop-main.cjs",
+      "index.html",
+      "app.js",
+      "equipment.json",
+      "*.css",
+      "xlsx.full.min.js",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.business",
+      "target": ["dmg", "zip"],
+      "artifactName": "Signal-AV-Presale-macOS-${version}-${arch}.${ext}"
+    },
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "artifactName": "Signal-AV-Presale-Windows-${version}-${arch}-Setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Signal AV Presale"
+    },
+    "portable": {
+      "artifactName": "Signal-AV-Presale-Windows-${version}-${arch}-Portable.${ext}"
+    }
+  }
+}
