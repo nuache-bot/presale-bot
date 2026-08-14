@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal — AV Presale Workspace</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="features.css" />
+  <link rel="stylesheet" href="advisor.css" />
+  <link rel="stylesheet" href="theatre.css" />
+  <link rel="stylesheet" href="demo.css" />
+  <link rel="stylesheet" href="alternatives.css" />
+  <link rel="stylesheet" href="workflow.css" />
+  <style>.brand,.hero-row h1,.section-title h1,.panel h2,.metric-card strong,.project-logo,.form-step h2,.result-score>span,.empty-state h1{font-family:'Space Grotesk',Manrope,system-ui,sans-serif}</style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Signal home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>signal</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌁</span>Обзор</button>
+        <button class="nav-item" data-view="projects"><span class="nav-icon">□</span>Проекты <b>8</b></button>
+        <button class="nav-item" data-view="solutions"><span class="nav-icon">◇</span>Решения</button>
+        <button class="nav-item" data-view="diagram"><span class="nav-icon">⌘</span>Схемы</button>
+        <button class="nav-item" data-view="catalog"><span class="nav-icon">≡</span>Каталог</button>
+        <button class="nav-item" data-view="advisor"><span class="nav-icon">✦</span>AI-советник</button>
+      </nav>
+
+      <div class="sidebar-section">
+        <span class="eyebrow">ИНСТРУМЕНТЫ</span>
+        <button class="nav-item" data-view="brief"><span class="nav-icon">＋</span>Новый бриф</button>
+        <button class="nav-item" data-view="check"><span class="nav-icon">✓</span>Проверка BOM</button>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="mini-status"><span class="status-dot"></span><div><strong>База актуальна</strong><small>2 418 позиций</small></div></div>
+        <div class="profile"><span class="avatar">АК</span><div><strong>Алексей К.</strong><small>Presale engineer</small></div><button>•••</button></div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Рабочее пространство</span><b>/</b><strong id="page-title">Обзор</strong></div>
+        <div class="top-actions">
+          <label class="search"><span>⌕</span><input id="search" placeholder="Поиск по проектам, моделям…" /><kbd>⌘ K</kbd></label>
+          <button class="icon-btn" id="notifications-btn" aria-label="Уведомления">♢<span class="notice"></span></button>
+          <button class="primary-btn" id="new-project">＋ Новый проект</button>
+        </div>
+      </header>
+
+      <section id="dashboard-view" class="view active">
+        <div class="hero-row">
+          <div>
+            <span class="overline">ПЯТНИЦА, 14 АВГУСТА</span>
+            <h1>Доброе утро, Алексей.</h1>
+            <p>В работе 8 проектов. Два требуют вашего внимания сегодня.</p>
+          </div>
+          <div class="week-score"><div class="score-ring"><strong>84</strong><small>/100</small></div><div><span>Качество пресейла</span><strong>+6 за неделю</strong></div></div>
+        </div>
+
+        <div class="metrics">
+          <article class="metric-card"><span class="metric-icon blue">↗</span><div><small>АКТИВНЫЙ ПАЙПЛАЙН</small><strong>₽ 24,8 млн</strong><p><b>+12%</b> к прошлому месяцу</p></div></article>
+          <article class="metric-card"><span class="metric-icon violet">◫</span><div><small>ПРОЕКТОВ В РАБОТЕ</small><strong>8</strong><p>3 на этапе решения</p></div></article>
+          <article class="metric-card"><span class="metric-icon amber">◷</span><div><small>ТРЕБУЮТ ВНИМАНИЯ</small><strong>2</strong><p class="warn">Дедлайн сегодня</p></div></article>
+          <article class="metric-card"><span class="metric-icon green">✓</span><div><small>КОНВЕРСИЯ</small><strong>68%</strong><p><b>+4%</b> за квартал</p></div></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel projects-panel">
+            <div class="panel-head"><div><h2>Активные проекты</h2><p>Последние изменения и следующие действия</p></div><button class="text-btn" data-view="projects">Все проекты →</button></div>
+            <div class="project-list" id="project-list"></div>
+          </section>
+
+          <aside class="right-column">
+            <section class="panel activity-panel">
+              <div class="panel-head"><div><h2>Требуют внимания</h2><p>Риски и незакрытые вопросы</p></div><span class="counter">2</span></div>
+              <div class="attention-item"><span class="attention-icon">!</span><div><strong>Не подтверждён PoE-бюджет</strong><p>Переговорные · 8× MXN5W-C</p><small>Дедлайн сегодня</small></div><button data-view="check">→</button></div>
+              <div class="attention-item"><span class="attention-icon purple">?</span><div><strong>Нужны размеры помещения</strong><p>Тихий кинотеатр · 20 мест</p><small>Ожидаем клиента 2 дня</small></div><button data-view="brief">→</button></div>
+            </section>
+
+            <section class="panel quick-panel">
+              <div class="panel-head"><div><h2>Быстрый старт</h2><p>Создайте результат за несколько минут</p></div></div>
+              <button class="quick-action" id="quick-brief"><span>＋</span><div><strong>Заполнить бриф</strong><small>Собрать требования клиента</small></div><b>→</b></button>
+              <button class="quick-action" id="quick-bom"><span>✓</span><div><strong>Проверить спецификацию</strong><small>Совместимость и пробелы</small></div><b>→</b></button>
+              <button class="quick-action" id="quick-proposal"><span>⌁</span><div><strong>Собрать КП</strong><small>Из готового решения</small></div><b>→</b></button>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section id="projects-view" class="view simple-view">
+        <div class="section-title"><div><span class="overline">ПАЙПЛАЙН</span><h1>Проекты</h1><p>Все пресейл-возможности в одном месте.</p></div><button class="primary-btn" id="new-project-2">＋ Новый проект</button></div>
+        <div class="kanban" id="kanban"></div>
+      </section>
+
+      <section id="brief-view" class="view simple-view">
+        <div class="workflow-strip"><span class="current"><b>1</b>Проект</span><span><b>2</b>Требования</span><span><b>3</b>Решение</span><span><b>4</b>Проверка</span><span><b>5</b>Схема</span></div>
+        <div class="section-title"><div><span class="overline">НОВЫЙ ПРОЕКТ</span><h1>Бриф AV-решения</h1><p>Ответьте на ключевые вопросы — система сформирует основу решения.</p></div><span class="step-pill">Шаг <b id="step-current">1</b> из 3</span></div>
+        <div class="brief-layout">
+          <div class="panel form-panel">
+            <div class="form-step active" data-step="1">
+              <h2>Контекст проекта</h2><p>Начнём с базовой информации о задаче.</p>
+              <div class="field-grid"><label>Название проекта<input id="brief-name" value="Переговорная для офиса" /></label><label>Заказчик<input id="brief-client" value="ООО «Север»" /></label></div>
+              <label>Тип пространства<select id="space-type"><optgroup label="Популярные"><option value="meeting">Переговорная комната</option><option value="education">Учебная аудитория</option><option value="conference">Конференц-зал</option><option value="theatre">Театр / зрительный зал</option></optgroup><optgroup label="Другие помещения"><option value="assembly">Актовый зал</option><option value="cinema">Кинозал</option><option value="museum">Музей / выставочное пространство</option><option value="restaurant">Ресторан / банкетный зал</option><option value="sports">Спортивный зал</option><option value="studio">Студия записи / трансляции</option><option value="control">Диспетчерская / ситуационный центр</option><option value="hotel">Гостиничный конференц-комплекс</option></optgroup></select></label>
+              <div class="field-grid three"><label>Площадь зала, м²<input id="brief-area" type="number" value="48" /></label><label>Вместимость<input id="brief-capacity" type="number" value="16" /></label><label>Бюджет, ₽<input id="brief-budget" type="number" value="1800000" /></label></div>
+              <div id="theatre-fields" class="theatre-fields"><div class="theatre-banner"><span>♬</span><div><strong>Параметры театрального комплекса</strong><small>Влияют на мощность системы, число каналов и состав сценической инфраструктуры.</small></div></div><div class="field-grid three"><label>Ширина сцены, м<input id="stage-width" type="number" value="14"></label><label>Глубина сцены, м<input id="stage-depth" type="number" value="10"></label><label>Радиоканалов<input id="wireless-channels" type="number" value="16"></label></div><div class="field-grid three"><label>Балкон<select id="has-balcony"><option value="no">Нет</option><option value="yes">Есть</option></select></label><label>Оркестровая яма<select id="has-orchestra"><option value="yes">Есть</option><option value="no">Нет</option></select></label><label>Целевой SPL<select id="target-spl"><option value="100">100 dBA · речь</option><option value="105" selected>105 dBA · спектакль</option><option value="110">110 dBA · концерт</option></select></label></div></div>
+            </div>
+            <div class="form-step" data-step="2">
+              <h2>Сценарии использования</h2><p>Выберите всё, что должно работать в помещении.</p>
+              <div class="brand-choice-panel"><div class="choice-head"><span>АЛЬТЕРНАТИВНЫЕ ВАРИАНТЫ</span><small>Бренды выбираются независимо для каждой подсистемы</small></div><div class="field-grid three"><label>Аудиосистема<select id="preferred-audio"><option value="shure">Shure</option><option value="biamp">Biamp</option><option value="yamaha">Yamaha</option></select></label><label>Видеокоммутация<select id="preferred-video"><option value="wyrestorm">WyreStorm</option><option value="crestron">Crestron</option></select></label><label>Камеры<select id="preferred-camera"><option value="lumens">Lumens</option><option value="crestron">Crestron 1 Beyond</option></select></label></div></div>
+              <div class="option-grid">
+                <label class="option active"><input type="checkbox" checked><span>◉</span><strong>Видеоконференции</strong><small>Teams / Zoom / Webex</small></label>
+                <label class="option active"><input type="checkbox" checked><span>⌁</span><strong>Презентации</strong><small>Контент с ноутбука</small></label>
+                <label class="option"><input type="checkbox"><span>♪</span><strong>Звукоусиление</strong><small>Речь и программа</small></label>
+                <label class="option"><input type="checkbox"><span>▣</span><strong>Запись</strong><small>Аудио или видео</small></label>
+                <label class="option theatre-option"><input type="checkbox" checked><span>♬</span><strong>Спектакли и мюзиклы</strong><small>FOH, сцена, мониторинг</small></label>
+                <label class="option theatre-option"><input type="checkbox" checked><span>◌</span><strong>Оркестр</strong><small>Яма и акустические инструменты</small></label>
+                <label class="option theatre-option"><input type="checkbox" checked><span>↔</span><strong>Гастрольный вход</strong><small>Подключение внешнего пульта</small></label>
+              </div>
+            </div>
+            <div class="form-step" data-step="3">
+              <h2>Предварительное решение</h2><p>Конфигурация построена по требованиям и базе AV Multimedia.</p>
+              <div class="solution-summary"><span class="success-mark">✓</span><div><strong>Решение готово к проверке</strong><p>6 позиций · ориентир ₽ 1,62 млн · 2 замечания</p></div></div>
+              <div class="bom-mini" id="bom-mini"></div>
+            </div>
+            <div class="form-footer"><button class="secondary-btn" id="prev-step" disabled>Назад</button><button class="primary-btn" id="next-step">Продолжить →</button></div>
+          </div>
+          <aside class="panel helper-panel"><span class="ai-badge">✦ AV COPILOT</span><h3>Подсказка</h3><p id="helper-text">Укажите площадь и вместимость — это поможет оценить покрытие микрофонов и акустики.</p><div class="helper-rule"></div><small>Данные можно уточнить позже. Все допущения попадут в итоговое КП.</small></aside>
+        </div>
+      </section>
+
+      <section id="check-view" class="view simple-view">
+        <div class="workflow-strip"><span class="done"><b>✓</b>Проект</span><span class="done"><b>✓</b>Требования</span><span class="done"><b>✓</b>Решение</span><span class="current"><b>4</b>Проверка</span><span><b>5</b>Схема</span></div>
+        <div class="section-title"><div><span class="overline">ИНЖЕНЕРНАЯ ПРОВЕРКА</span><h1>Проверка спецификации</h1><p>Совместимость, питание, инфраструктура и полнота решения.</p></div><button class="secondary-btn" id="run-check">↻ Проверить снова</button></div>
+        <div class="check-grid">
+          <section class="panel bom-panel"><div class="panel-head"><div><h2>Спецификация</h2><p>Переговорная · версия 3</p></div><span class="tag neutral">6 позиций</span></div><div id="bom-table"></div></section>
+          <aside class="panel result-panel"><div class="result-score"><span id="check-score">82</span><div><strong id="check-label">Хорошая основа</strong><small id="check-summary">2 замечания до готовности</small></div></div><div id="dynamic-checks"><div class="check-result ok"><span>✓</span><div><strong>Dante-совместимость</strong><p>Все сетевые устройства совместимы.</p></div></div><div class="check-result bad"><span>!</span><div><strong>PoE-бюджет не подтверждён</strong><p>Нужно минимум 196 Вт с резервом 20%.</p></div></div><div class="check-result warn-result"><span>?</span><div><strong>Не указан USB-удлинитель</strong><p>Проверьте расстояние от стола до стойки.</p></div></div></div><button class="secondary-btn full" id="check-to-diagram">Открыть схему соединений →</button><button class="primary-btn full" id="create-proposal">Сформировать КП →</button></aside>
+        </div>
+      </section>
+
+      <section id="solutions-view" class="view simple-view"><div class="section-title"><div><span class="overline">ТИПОВЫЕ АРХИТЕКТУРЫ</span><h1>Библиотека решений</h1><p>Готовые составы, правила и схемы для быстрого старта.</p></div><button class="primary-btn" data-view="brief">＋ Новое решение</button></div><div class="solution-library" id="solution-library"></div></section>
+      <section id="diagram-view" class="view simple-view">
+        <div class="workflow-strip"><span class="done"><b>✓</b>Проект</span><span class="done"><b>✓</b>Требования</span><span class="done"><b>✓</b>Решение</span><span class="done"><b>✓</b>Проверка</span><span class="current"><b>5</b>Схема</span></div>
+        <div class="section-title"><div><span class="overline">АВТОМАТИЧЕСКАЯ ДОКУМЕНТАЦИЯ</span><h1>Схема соединений</h1><p id="diagram-subtitle">Переговорная · построено из текущей спецификации.</p></div><div class="diagram-actions"><select id="diagram-template"><option value="conference">Переговорная</option><option value="education">Учебная аудитория</option><option value="theatre">Театр / сцена</option><option value="sound">Звукоусиление</option><option value="wireless">Радиосистема</option></select><button class="secondary-btn" id="download-diagram">↓ Скачать SVG</button><button class="primary-btn" id="finish-project">Завершить проект ✓</button></div></div>
+        <section class="panel diagram-panel">
+          <div class="diagram-toolbar"><div id="diagram-legend"></div><span class="diagram-status"><i></i> Все соединения валидны</span></div>
+          <div class="diagram-canvas" id="diagram-canvas"></div>
+        </section>
+        <div class="connection-table panel"><div class="panel-head"><div><h2>Кабельный журнал</h2><p>Типы сигналов и рекомендуемые линии</p></div><span class="tag neutral" id="connection-count">0 линий</span></div><div id="connection-list"></div></div>
+      </section>
+      <section id="catalog-view" class="view simple-view">
+        <div class="section-title"><div><span class="overline">ОФЛАЙН-БАЗА</span><h1>Каталог оборудования</h1><p><span id="equipment-count">0</span> позиций сохранено на этом Mac.</p></div><div class="catalog-actions"><button class="update-btn" id="update-catalog">↻ Обновить базу</button><label class="secondary-btn import-label">↑ Загрузить прайс<input id="catalog-import" type="file" accept=".xlsx,.xls,.csv,.json,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"></label><button class="secondary-btn" id="catalog-export">↓ Экспорт</button><button class="primary-btn" id="add-equipment">＋ Добавить</button></div></div>
+        <section class="panel catalog-panel"><div class="catalog-filters"><label class="search catalog-search"><span>⌕</span><input id="catalog-search" placeholder="Модель, производитель, категория…"></label><select id="catalog-category"><option value="">Все категории</option></select><span class="offline-badge"><i></i> Offline ready</span></div><div class="equipment-table"><div class="equipment-head"><span>Модель / описание</span><span>Производитель</span><span>Категория</span><span>Интерфейсы</span><span>Цена</span></div><div id="equipment-list"></div></div></section>
+      </section>
+      <section id="advisor-view" class="view simple-view">
+        <div class="section-title"><div><span class="overline">ЛОКАЛЬНЫЙ ПРЕСЕЙЛ-АССИСТЕНТ</span><h1>AI-советник</h1><p>Проверяет проект и объясняет замечания без передачи данных в интернет.</p></div><div class="agent-mode"><span class="offline-badge"><i></i> Offline</span><select id="agent-mode"><option value="offline">Локальные правила</option><option value="cloud" disabled>OpenAI API · позже</option></select></div></div>
+        <div class="advisor-grid">
+          <section class="panel advisor-main"><div class="advisor-head"><div class="agent-orb">✦</div><div><strong>Signal AV Copilot</strong><small>Инженерная база · 12 правил · офлайн</small></div><button class="secondary-btn" id="analyze-project">Проверить проект</button></div><div class="chat-stream" id="chat-stream"><div class="agent-message"><span>✦</span><div><strong>Проект готов к анализу</strong><p>Я проверю состав BOM, типы соединений, PoE-бюджет, наличие DSP и соответствие выбранному сценарию.</p></div></div></div><form class="agent-input" id="agent-form"><input id="agent-question" placeholder="Например: хватит ли PoE-бюджета?"><button class="primary-btn">Спросить →</button></form></section>
+          <aside class="panel rules-panel"><div class="panel-head"><div><h2>Что проверяет агент</h2><p>Работает полностью локально</p></div></div><div class="rule-list"><div><span>✓</span><p><strong>Совместимость интерфейсов</strong><small>Dante, AES67, USB, analog</small></p></div><div><span>✓</span><p><strong>Питание и сеть</strong><small>PoE-класс, бюджет, резерв</small></p></div><div><span>✓</span><p><strong>Полнота решения</strong><small>DSP, коммутатор, кабели</small></p></div><div><span>✓</span><p><strong>Сценарные риски</strong><small>AEC, SPL, радиочастоты</small></p></div></div><div class="privacy-note"><strong>Данные остаются на Mac</strong><p>Офлайн-режим не отправляет проекты, цены и имена клиентов во внешние сервисы.</p></div></aside>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog id="equipment-dialog"><form method="dialog" id="equipment-form"><div class="dialog-head"><div><span class="overline">НОВАЯ ПОЗИЦИЯ</span><h2>Добавить оборудование</h2></div><button value="cancel" class="dialog-close">×</button></div><label>Модель<input name="model" required placeholder="Например, MXA920W-S"></label><label>Описание<input name="title" required placeholder="Потолочный микрофонный массив"></label><div class="field-grid"><label>Производитель<input name="brand" required value="Shure"></label><label>Категория<input name="category" required placeholder="Микрофоны"></label></div><div class="field-grid"><label>Интерфейсы<input name="interfaces" placeholder="Dante, PoE+"></label><label>Цена, ₽<input name="price" type="number" value="0"></label></div><div class="form-footer"><button value="cancel" class="secondary-btn">Отмена</button><button value="default" class="primary-btn" id="save-equipment">Сохранить</button></div></form></dialog>
+  <dialog id="update-dialog" class="wide-dialog"><form method="dialog" id="update-form"><div class="dialog-head"><div><span class="overline">ЦЕНТР ОБНОВЛЕНИЯ</span><h2>Обновить базу оборудования</h2><p>Опишите запрос или выберите производителей.</p></div><button value="cancel" class="dialog-close">×</button></div><label>Запрос на обновление<textarea id="update-query">Обнови актуальные модели Martin Audio, Biamp, Shure, Allen & Heath, WyreStorm, Lumens, Crestron, EM Acoustics и Yamaha</textarea></label><div class="brand-selector" id="brand-selector"></div><div class="update-source"><span>Источник демо</span><strong>Встроенные проверенные пакеты производителей</strong><small>Для живого обновления будет подключён облачный API и официальные сайты.</small></div><div class="update-preview" id="update-preview"><span>↻</span><p>Выберите бренды и нажмите «Найти обновления».</p></div><div class="form-footer"><button value="cancel" class="secondary-btn">Отмена</button><button type="button" class="secondary-btn" id="scan-updates">Найти обновления</button><button type="submit" class="primary-btn" id="apply-updates" disabled>Применить</button></div></form></dialog>
+  <dialog id="proposal-dialog" class="proposal-dialog"><div class="proposal-preview" id="proposal-preview"></div><div class="dialog-actions"><button class="secondary-btn" id="close-proposal">Закрыть</button><button class="secondary-btn" id="print-proposal">Печать</button><button class="primary-btn" id="download-proposal">↓ Скачать HTML</button></div></dialog>
+  <dialog id="info-dialog"><div class="dialog-head"><div><span class="overline" id="info-kicker">СИСТЕМА</span><h2 id="info-title">Уведомления</h2></div><button class="dialog-close" id="close-info">×</button></div><div id="info-content"></div></dialog>
+  <dialog id="project-dialog" class="wide-dialog"><form id="project-edit-form"><div class="dialog-head"><div><span class="overline">РЕДАКТИРОВАНИЕ ПРОЕКТА</span><h2 id="project-dialog-title">Проект</h2></div><button type="button" class="dialog-close">×</button></div><input type="hidden" name="projectId"><div class="field-grid"><label>Название<input name="name" required></label><label>Заказчик<input name="client" required></label></div><div class="field-grid three"><label>Тип помещения<select name="spaceType"><option value="meeting">Переговорная</option><option value="education">Учебная аудитория</option><option value="conference">Конференц-зал</option><option value="theatre">Театр</option><option value="assembly">Актовый зал</option><option value="cinema">Кинозал</option><option value="museum">Музей</option><option value="restaurant">Ресторан</option><option value="sports">Спортивный зал</option><option value="studio">Студия</option><option value="control">Ситуационный центр</option><option value="hotel">Конференц-комплекс</option></select></label><label>Площадь, м²<input name="area" type="number" required></label><label>Вместимость<input name="capacity" type="number" required></label></div><div class="field-grid"><label>Бюджет, ₽<input name="budget" type="number"></label><label>Статус<select name="status"><option>В работе</option><option>Ожидаем</option><option>Проверка</option><option>КП отправлено</option></select></label></div><div class="form-footer"><button type="button" class="secondary-btn" id="delete-project">Удалить</button><div class="dialog-actions-inline"><button type="button" class="secondary-btn" id="continue-project">Продолжить проектирование</button><button type="submit" class="primary-btn">Сохранить</button></div></div></form></dialog>
+  <div class="toast" id="toast">Готово</div>
+  <script src="xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
